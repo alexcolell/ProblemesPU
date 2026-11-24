@@ -1,2 +1,2 @@
 # ProblemesPU
-Problemes de Proves Unitaries d'Enginyeria del Programari
+Problemes de Proves Unitàries d'Enginyeria del Programari
