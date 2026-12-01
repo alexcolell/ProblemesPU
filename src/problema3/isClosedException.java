@@ -1,8 +1,8 @@
 package problema3;
 
-public class isClosedException extends Exception {
+public class IsClosedException extends Exception {
 
-    public isClosedException(String message) {
+    public IsClosedException(String message) {
         super(message);
     }
 }

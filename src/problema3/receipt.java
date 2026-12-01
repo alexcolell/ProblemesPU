@@ -2,21 +2,20 @@ package problema3;
 
 import java.math.BigDecimal;
 
-public class receipt {
+public class Receipt {
 
     private BigDecimal total;
     private boolean closed;
 
-    public receipt() {
+    public Receipt() {
         total = BigDecimal.ZERO;
         closed = false;
     }
 
-    public void addLine(BigDecimal pricePerUnit, int numUnits)
-            throws isClosedException {
+    public void addLine(BigDecimal pricePerUnit, int numUnits) throws IsClosedException {
 
         if (closed) {
-            throw new isClosedException("Receipt is closed");
+            throw new IsClosedException("Receipt is closed");
         }
 
         BigDecimal amount = pricePerUnit.multiply(
@@ -25,11 +24,10 @@ public class receipt {
         total = total.add(amount);
     }
 
-    public void addTaxes(BigDecimal percent)
-            throws isClosedException {
+    public void addTaxes(BigDecimal percent) throws IsClosedException {
 
         if (closed) {
-            throw new isClosedException("Receipt is closed");
+            throw new IsClosedException("Receipt is closed");
         }
 
         BigDecimal taxes = total.multiply(percent)
